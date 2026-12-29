@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace file delete",
+    "description": "Adds a right-click Delete action to workspace files, working over LAN and IPv6 remote access."
+  }
+}
