@@ -1,0 +1,8 @@
+node_modules/
+stt-config.json
+.siliconflow_key
+.groq_key
+tls/
+*.pem
+*.key
+.DS_Store
